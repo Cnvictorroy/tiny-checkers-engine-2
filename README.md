@@ -1,8 +1,14 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Cnvictorroy/tiny-checkers-engine-2/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Cnvictorroy/tiny-checkers-engine-2/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # 4 KiB English draughts engine
 
 `main.py` is a standalone Python 3.13 entrypoint of 3,287 bytes. It
 uses only the standard library, talks to the env at `MAKEFUN_ENV_URL`
 over a persistent HTTP connection, and exits when the env reports completion.
+
+Built for [make.fun's "The strongest checkers engine in 4 KB of Python" bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
 ## Engine
 
@@ -20,11 +26,9 @@ over a persistent HTTP connection, and exits when the env reports completion.
 
 ## Verification
 
-The v2 baseline of seven local practice trials finished 34/97/37 at a mean Elo of 1296.3.
-The slowest move took 552 ms.
-
-Trials 0 and 5 were rerun after repackaging and reproduced the v2
-scores and every move. See TEST-REPORT.md for scores and timing.
+Seven local practice trials finished 34/97/37 at a mean Elo of 1296.3.
+The slowest move took 552 ms. Trials 0 and 5 were rerun after
+repackaging and reproduced the v2 scores and every move.
 
 The readable source is at `local/engine-v2.py`. The ASCII entrypoint
 wraps the original LZMA payload in Base64. The kit, readable source,
